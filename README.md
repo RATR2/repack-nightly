@@ -2,12 +2,14 @@
 
 Nightly builds of [Repack](https://github.com/RATR2/repack). Every build is a branch named after the commit it was built from.
 
-latest publish: [`06112be`](https://github.com/RATR2/repack/commit/06112be21ece451375e1011a8ac859d63bcfc280) ([branch](https://github.com/RATR2/repack-nightly/tree/06112be))
+latest publish: [`58a77dc`](https://github.com/RATR2/repack/commit/58a77dcf8ac806cb4d65a13f45d7609c4e190171) ([branch](https://github.com/RATR2/repack-nightly/tree/58a77dc))
 
 ## Changes since last release
 
 Since [`1.1.0`](https://github.com/RATR2/repack/releases/tag/1.1.0):
 
+- [`58a77dc`](https://github.com/RATR2/repack/commit/58a77dcf8ac806cb4d65a13f45d7609c4e190171) Retry nightly build
+- [`4b51d87`](https://github.com/RATR2/repack/commit/4b51d8780a31ed2bb161980575f9e955792c8770) Cutscene calls
 - [`06112be`](https://github.com/RATR2/repack/commit/06112be21ece451375e1011a8ac859d63bcfc280) Fix stuck invisible
 - [`ae742f8`](https://github.com/RATR2/repack/commit/ae742f8bc70b801161c6da8331f6b5354e670052) Shield instead of invulnerable
 - [`2583eb2`](https://github.com/RATR2/repack/commit/2583eb23326b3e9e1cba54d0e1df463533817882) Fabulous notice on join
