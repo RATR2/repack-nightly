@@ -2,12 +2,13 @@
 
 Nightly builds of [Repack](https://github.com/RATR2/repack). Every build is a branch named after the commit it was built from.
 
-latest publish: [`58a77dc`](https://github.com/RATR2/repack/commit/58a77dcf8ac806cb4d65a13f45d7609c4e190171) ([branch](https://github.com/RATR2/repack-nightly/tree/58a77dc))
+latest publish: [`373f2e4`](https://github.com/RATR2/repack/commit/373f2e4841b42dc5914f51ff9c43dd16914b753a) ([branch](https://github.com/RATR2/repack-nightly/tree/373f2e4))
 
 ## Changes since last release
 
 Since [`1.1.0`](https://github.com/RATR2/repack/releases/tag/1.1.0):
 
+- [`373f2e4`](https://github.com/RATR2/repack/commit/373f2e4841b42dc5914f51ff9c43dd16914b753a) Sidebar and tab list
 - [`58a77dc`](https://github.com/RATR2/repack/commit/58a77dcf8ac806cb4d65a13f45d7609c4e190171) Retry nightly build
 - [`4b51d87`](https://github.com/RATR2/repack/commit/4b51d8780a31ed2bb161980575f9e955792c8770) Cutscene calls
 - [`06112be`](https://github.com/RATR2/repack/commit/06112be21ece451375e1011a8ac859d63bcfc280) Fix stuck invisible
