@@ -2,12 +2,13 @@
 
 Nightly builds of [Repack](https://github.com/RATR2/repack). Every build is a branch named after the commit it was built from.
 
-latest publish: [`373f2e4`](https://github.com/RATR2/repack/commit/373f2e4841b42dc5914f51ff9c43dd16914b753a) ([branch](https://github.com/RATR2/repack-nightly/tree/373f2e4))
+latest publish: [`9995dd9`](https://github.com/RATR2/repack/commit/9995dd995f01447d1e6db25389cc34e2e297c63f) ([branch](https://github.com/RATR2/repack-nightly/tree/9995dd9))
 
 ## Changes since last release
 
 Since [`1.1.0`](https://github.com/RATR2/repack/releases/tag/1.1.0):
 
+- [`9995dd9`](https://github.com/RATR2/repack/commit/9995dd995f01447d1e6db25389cc34e2e297c63f) Animated pictures
 - [`373f2e4`](https://github.com/RATR2/repack/commit/373f2e4841b42dc5914f51ff9c43dd16914b753a) Sidebar and tab list
 - [`58a77dc`](https://github.com/RATR2/repack/commit/58a77dcf8ac806cb4d65a13f45d7609c4e190171) Retry nightly build
 - [`4b51d87`](https://github.com/RATR2/repack/commit/4b51d8780a31ed2bb161980575f9e955792c8770) Cutscene calls
