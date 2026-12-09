@@ -2,12 +2,13 @@
 
 Nightly builds of [Repack](https://github.com/RATR2/repack). Every build is a branch named after the commit it was built from.
 
-latest publish: [`c4cd115`](https://github.com/RATR2/repack/commit/c4cd11537bc3c29fdad31f90b271874e24d1a697) ([branch](https://github.com/RATR2/repack-nightly/tree/c4cd115))
+latest publish: [`5da0eca`](https://github.com/RATR2/repack/commit/5da0ecacbbabe1f7d1e26dc06e51ff147d907535) ([branch](https://github.com/RATR2/repack-nightly/tree/5da0eca))
 
 ## Changes since last release
 
 Since [`1.1.0`](https://github.com/RATR2/repack/releases/tag/1.1.0):
 
+- [`5da0eca`](https://github.com/RATR2/repack/commit/5da0ecacbbabe1f7d1e26dc06e51ff147d907535) Anchored pictures
 - [`c4cd115`](https://github.com/RATR2/repack/commit/c4cd11537bc3c29fdad31f90b271874e24d1a697) Glyph registry and pack conflicts
 - [`9995dd9`](https://github.com/RATR2/repack/commit/9995dd995f01447d1e6db25389cc34e2e297c63f) Animated pictures
 - [`373f2e4`](https://github.com/RATR2/repack/commit/373f2e4841b42dc5914f51ff9c43dd16914b753a) Sidebar and tab list
