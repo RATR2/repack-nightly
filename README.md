@@ -2,12 +2,13 @@
 
 Nightly builds of [Repack](https://github.com/RATR2/repack). Every build is a branch named after the commit it was built from.
 
-latest publish: [`d9eb8c5`](https://github.com/RATR2/repack/commit/d9eb8c526f220004136a04f9e61a1c0d3aa5a3af) ([branch](https://github.com/RATR2/repack-nightly/tree/d9eb8c5))
+latest publish: [`64731f0`](https://github.com/RATR2/repack/commit/64731f07d27b144c6accc72814de4f40c1521384) ([branch](https://github.com/RATR2/repack-nightly/tree/64731f0))
 
 ## Changes since last release
 
 Since [`1.1.0`](https://github.com/RATR2/repack/releases/tag/1.1.0):
 
+- [`64731f0`](https://github.com/RATR2/repack/commit/64731f07d27b144c6accc72814de4f40c1521384) One rule per HUD rule
 - [`d9eb8c5`](https://github.com/RATR2/repack/commit/d9eb8c526f220004136a04f9e61a1c0d3aa5a3af) HUD bars
 - [`5da0eca`](https://github.com/RATR2/repack/commit/5da0ecacbbabe1f7d1e26dc06e51ff147d907535) Anchored pictures
 - [`c4cd115`](https://github.com/RATR2/repack/commit/c4cd11537bc3c29fdad31f90b271874e24d1a697) Glyph registry and pack conflicts
