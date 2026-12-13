@@ -2,12 +2,13 @@
 
 Nightly builds of [Repack](https://github.com/RATR2/repack). Every build is a branch named after the commit it was built from.
 
-latest publish: [`7ea349c`](https://github.com/RATR2/repack/commit/7ea349cfe8a51a89d13ce93b591d4878f56a4d59) ([branch](https://github.com/RATR2/repack-nightly/tree/7ea349c))
+latest publish: [`1b583d9`](https://github.com/RATR2/repack/commit/1b583d9ef766139cfce9c2ad202ab8f6d65cb0f0) ([branch](https://github.com/RATR2/repack-nightly/tree/1b583d9))
 
 ## Changes since last release
 
 Since [`1.1.0`](https://github.com/RATR2/repack/releases/tag/1.1.0):
 
+- [`1b583d9`](https://github.com/RATR2/repack/commit/1b583d9ef766139cfce9c2ad202ab8f6d65cb0f0) Sky function files
 - [`7ea349c`](https://github.com/RATR2/repack/commit/7ea349cfe8a51a89d13ce93b591d4878f56a4d59) Sidebar and tab API
 - [`254966d`](https://github.com/RATR2/repack/commit/254966d2323e31e2c58a0fb118b6904cd70c7bee) editor events docs
 - [`52a007e`](https://github.com/RATR2/repack/commit/52a007e37802c65e0f8bf3fa60d4212e0733e648) no fabulous notice for mod
